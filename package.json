@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "instagram": "node instagram/export.mjs"
+    "instagram": "node instagram/export.mjs",
+    "instagram:preview": "open instagram/out/preview.html"
   },
   "dependencies": {
     "@calcom/embed-react": "^1.5.3",

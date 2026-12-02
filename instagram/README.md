@@ -2,6 +2,14 @@
 
 Templates for every yaniv_builds piece, drawn in the direction A language approved in APP-87. Edit the text, run one command, get PNGs at Instagram's exact size. Nothing here touches the site, and nothing is posted anywhere.
 
+## How to review it
+
+Pick one:
+
+1. **In the browser, nothing to run:** open [`instagram/out/GALLERY.md`](out/GALLERY.md) on the PR branch on GitHub. Every example PNG is shown there. Click an image for full size.
+2. **Contact sheet with the grid-crop toggle (Mac):** `pnpm install`, then `pnpm instagram:preview`. It opens `instagram/out/preview.html` in your browser. Tick **grid-crop** at the top to show the 3:4 and Reel centre-band boxes. It needs a network connection for the fonts.
+3. **Run the export yourself:** `pnpm instagram`, then look in `instagram/out/`.
+
 ## Export
 
 ```bash
