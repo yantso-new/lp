@@ -1,0 +1,272 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>yaniv_builds kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--vellum:#F7F6F1;--board:#E3E2DB;--ink:#121212;--graphite:#34332F;--muted:#5A5954;--code:#EFEEE7;--red:#C21F17}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--board)}
+body{font-family:"Public Sans",sans-serif;color:var(--graphite)}
+.stage{position:relative;overflow:hidden;flex:none}
+.frame{position:absolute;left:0;top:0;transform-origin:0 0;background:var(--vellum);overflow:visible}
+.sheetin{position:absolute;border:2px solid var(--ink);display:flex;flex-direction:column}
+.dt{display:flex;align-items:flex-end;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:8px;position:relative;flex:none}
+.dt::after{content:"";position:absolute;left:0;right:0;bottom:-7px;border-bottom:1px solid var(--ink)}
+.h{font-family:Archivo,sans-serif;font-stretch:76%;font-weight:800;text-transform:uppercase;color:var(--ink);letter-spacing:-.005em;line-height:.95;margin:0;flex:1;min-width:0}
+.bub{flex:none;border-radius:50%;background:var(--vellum);border:2px solid var(--ink);display:grid;grid-template-rows:1fr 1fr;text-align:center;font-family:Archivo,sans-serif;color:var(--ink);overflow:hidden}
+.bub span{display:flex;align-items:center;justify-content:center}
+.bub span:first-child{border-bottom:1.5px solid var(--ink);font-weight:800;padding-top:3px}
+.bub span:last-child{font-weight:600;padding-bottom:3px}
+.bub.dark{background:var(--ink);color:var(--vellum)}
+.bub.dark span:first-child{border-color:var(--vellum)}
+.tb{display:grid;border-top:2px solid var(--ink);font-family:Archivo,sans-serif;color:var(--ink);flex:none}
+.tb div{padding:6px 8px;border-left:1px solid var(--ink);min-width:0}
+.tb div:first-child{border-left:0}
+.tb small{display:block;font:600 9px/1.2 Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tb b{font-weight:700;font-size:13px}
+.tb .red{color:var(--red)}
+.fill{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.fill>svg{width:100%;height:100%}
+.fill.col{flex-direction:column;justify-content:center;align-items:stretch;gap:10px}
+.lede{font:500 12px/1.4 Archivo,sans-serif;color:var(--muted);margin-top:14px;flex:none}
+.lede b{color:var(--ink)}
+.copy{font-size:12px;line-height:1.4;color:var(--graphite)}
+.mono{font-family:"IBM Plex Mono",monospace}
+pre.code{margin:0;background:var(--code);border:1px solid rgba(18,18,18,.22);padding:12px;font-size:11.5px;line-height:1.5;color:var(--ink);white-space:pre}
+.hatch{background:repeating-linear-gradient(135deg,rgba(18,18,18,.14) 0 1px,transparent 1px 6px)}
+.ph-box{width:100%;height:100%;border:1px dashed var(--muted);display:grid;place-items:center;padding:8px}
+.ph-box span{font:italic 400 13px/1.2 "Public Sans",sans-serif;color:var(--muted);background:var(--vellum);padding:2px 6px;text-align:center}
+.rev{position:relative;display:inline-block;white-space:nowrap}
+.rev>svg{position:absolute;overflow:visible;pointer-events:none}
+.safe{position:absolute;pointer-events:none;border:1px dashed rgba(194,31,23,.55);display:none}
+body.guides .safe{display:block}
+/* Overflow is shown, never clipped: the offending box gets a red outline and a flag. */
+.over{outline:2px solid var(--red);outline-offset:-2px;background-image:repeating-linear-gradient(135deg,rgba(194,31,23,.12) 0 1px,transparent 1px 6px)}
+.sheetin.over::after{content:"OVERFLOW";position:absolute;top:-1px;right:-1px;background:var(--red);color:var(--vellum);font:700 9px/1 Archivo,sans-serif;letter-spacing:.08em;padding:3px 5px}
+</style></head><body class=""><label style="position:sticky;top:0;display:block;padding:10px 20px;background:#121212;color:#F7F6F1;font:600 13px Archivo,sans-serif;z-index:9"><input type="checkbox" onchange="document.body.classList.toggle('guides',this.checked)"> Show grid-crop box (3:4 for posts, centre band for Reel covers). Off in exports.</label><main style="display:flex;flex-wrap:wrap;gap:28px;padding:24px 20px"><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">01-A-101-elevation <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">1</span><span style="font-size:10px">A-101</span></div><h2 class="h" data-fitx style="font-size:34px">Product design, drawn and built by the <span class="rev">same hand.</span></h2></div>
+      <div class="lede"><b>Elevation</b> · yaniv_builds · spec, design, code, automation, with AI</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 250 160" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Illustrative screen with the primary button circled">
+    <rect x="1" y="1" width="248" height="158" fill="none" stroke="#121212" stroke-width="1.2"/>
+    <path d="M1 22h248M60 22v137" stroke="#121212" stroke-width="1"/>
+    <g fill="#5A5954"><rect x="8" y="34" width="40" height="3"/><rect x="8" y="44" width="32" height="3"/><rect x="8" y="54" width="36" height="3"/><rect x="72" y="36" width="90" height="4"/><rect x="72" y="56" width="160" height="2"/><rect x="72" y="70" width="160" height="2"/><rect x="72" y="84" width="160" height="2"/><rect x="72" y="98" width="160" height="2"/></g>
+    <rect x="188" y="6" width="54" height="11" fill="#121212"/>
+    <circle cx="215" cy="11.5" r="16" fill="none" stroke="#121212" stroke-width="1.2"/>
+    <text x="74" y="140" font-family="Public Sans" font-size="9" fill="#5A5954">Illustrative screen. Not a client project.</text></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">A-101</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>Elevation</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">02-A-201-handoff <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">2</span><span style="font-size:10px">A-201</span></div><h2 class="h" data-fitx style="font-size:38px">Section through the handoff</h2></div>
+      <div class="lede"><b>Section A-A</b> · cut through any product team · not to scale</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diagram: a design layer and a build layer, with the handoff layer between them crossed out in red">
+    <text x="0" y="14" font-family="Archivo" font-weight="700" font-size="11" fill="#121212">DESIGN</text>
+    <rect x="0" y="22" width="360" height="34" fill="none" stroke="#121212" stroke-width="1.5"/>
+    <g stroke="#121212" stroke-width=".7"><path d="M10 56l20-34M30 56l20-34M50 56l20-34M70 56l20-34M90 56l20-34M110 56l20-34M130 56l20-34M150 56l20-34M170 56l20-34M190 56l20-34M210 56l20-34M230 56l20-34M250 56l20-34M270 56l20-34M290 56l20-34M310 56l20-34M330 56l20-34"/></g>
+    <path d="M0 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 14.285714285714286 0 a6.25 6.25 0 0 1 0 12.5 a6.25 6.25 0 0 1 0 12.5 a6.25 6.25 0 0 1 0 12.5 a6.25 6.25 0 0 1 0 12.5 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a7.142857142857143 7.142857142857143 0 0 1 -14.285714285714286 0 a6.25 6.25 0 0 1 0 -12.5 a6.25 6.25 0 0 1 0 -12.5 a6.25 6.25 0 0 1 0 -12.5 a6.25 6.25 0 0 1 0 -12.5 z" transform="translate(30,76)" fill="none" stroke="#C21F17" stroke-width="2"/>
+    <g font-family="Archivo" font-size="11" fill="#121212" font-weight="600"><text x="52" y="108">Spec</text><text x="122" y="108">Ticket</text><text x="200" y="108">Recording</text><text x="276" y="108">Thread</text></g>
+    <path d="M160 84l40 36M200 84l-40 36" stroke="#C21F17" stroke-width="2"/>
+    <text x="0" y="158" font-family="Archivo" font-weight="700" font-size="11" fill="#121212">BUILD</text>
+    <rect x="0" y="166" width="360" height="34" fill="#121212"/>
+    <text x="12" y="188" font-family="Archivo" font-weight="600" font-size="12" fill="#F7F6F1">Production code, from the same drawing</text></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">A-201</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Revision</small><b class="red">No handoff</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">03-A-401-parcela-ja <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">4</span><span style="font-size:10px">A-401</span></div><h2 class="h" data-fitx style="font-size:38px">Parcela Já: flow architecture</h2></div>
+      <div class="lede"><b>Real project</b> · discovery, scoping, flow architecture</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 104 58" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flow architecture: two rows of three steps feeding one highlighted output">
+    <g fill="none" stroke="#121212" stroke-width="1.2">
+      <rect x="1" y="6" width="22" height="12"/><rect x="32" y="6" width="22" height="12"/><rect x="63" y="6" width="22" height="12"/>
+      <rect x="1" y="38" width="22" height="12"/><rect x="32" y="38" width="22" height="12"/><rect x="63" y="36" width="38" height="16" stroke-width="2"/>
+      <path d="M23 12h9M54 12h9M23 44h9M54 44h9M85 12h8v24"/>
+    </g></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">A-401</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>Real project</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">04-A-311-carousel-1 <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">carousel</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:324px;height:405px;transform:scale(1)">
+    <div class="sheetin" data-fit style="inset:11px;padding:14px 14px 0">
+      <div class="dt"><div class="bub" style="width:40px;height:40px;"><span style="font-size:13px">1</span><span style="font-size:9px">A-311</span></div><h3 class="h" data-fitx style="font-size:28px">One button, drawn then built</h3></div>
+      
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 250 160" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Illustrative screen with the primary button circled">
+    <rect x="1" y="1" width="248" height="158" fill="none" stroke="#121212" stroke-width="1.2"/>
+    <path d="M1 22h248M60 22v137" stroke="#121212" stroke-width="1"/>
+    <g fill="#5A5954"><rect x="8" y="34" width="40" height="3"/><rect x="8" y="44" width="32" height="3"/><rect x="8" y="54" width="36" height="3"/><rect x="72" y="36" width="90" height="4"/><rect x="72" y="56" width="160" height="2"/><rect x="72" y="70" width="160" height="2"/><rect x="72" y="84" width="160" height="2"/><rect x="72" y="98" width="160" height="2"/></g>
+    <rect x="188" y="6" width="54" height="11" fill="#121212"/>
+    <circle cx="215" cy="11.5" r="16" fill="none" stroke="#121212" stroke-width="1.2"/>
+    <text x="74" y="140" font-family="Public Sans" font-size="9" fill="#5A5954">Illustrative screen. Not a client project.</text></svg></div>
+      <div class="tb" style="grid-template-columns:1fr 1.7fr 1.2fr;margin:0 -14px">
+    <div><small>Sheet</small><b style="font-size:18px">A-311</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Slide</small><b>1 of 3</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:10.125px;right:10.125px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">04-A-312-carousel-2 <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">carousel</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:324px;height:405px;transform:scale(1)">
+    <div class="sheetin" data-fit style="inset:11px;padding:14px 14px 0">
+      <div class="dt"><div class="bub" style="width:40px;height:40px;"><span style="font-size:13px">2</span><span style="font-size:9px">A-312</span></div><h3 class="h" data-fitx style="font-size:28px">Detail: the drawing</h3></div>
+      
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 260 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Dimensioned drawing of a button: 48 tall, radius 2, focus ring 2 px">
+    <rect x="30" y="44" width="180" height="52" rx="2" fill="#121212"/>
+    <text x="62" y="76" font-family="Archivo" font-weight="600" font-size="16" fill="#F7F6F1">Request site visit</text>
+    <rect x="24" y="38" width="192" height="64" rx="4" fill="none" stroke="#121212" stroke-dasharray="3 3"/>
+    <path d="M232 44v52M228 44h8M228 96h8" stroke="#121212" fill="none"/>
+    <text x="238" y="74" font-family="IBM Plex Mono" font-size="11" fill="#121212">48</text>
+    <path d="M30 22h28M30 18v8M58 18v8" stroke="#121212" fill="none"/>
+    <text x="34" y="14" font-family="IBM Plex Mono" font-size="11" fill="#121212">20</text>
+    <text x="30" y="124" font-family="Public Sans" font-size="11" fill="#34332F">radius 2 · Archivo 600, 16/1 · focus: 2 ring, 3 out</text></svg></div>
+      <div class="tb" style="grid-template-columns:1fr 1.7fr 1.2fr;margin:0 -14px">
+    <div><small>Sheet</small><b style="font-size:18px">A-312</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Slide</small><b>2 of 3</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:10.125px;right:10.125px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">04-A-313-carousel-3 <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">carousel</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:324px;height:405px;transform:scale(1)">
+    <div class="sheetin" data-fit style="inset:11px;padding:14px 14px 0">
+      <div class="dt"><div class="bub" style="width:40px;height:40px;"><span style="font-size:13px">3</span><span style="font-size:9px">A-313</span></div><h3 class="h" data-fitx style="font-size:28px">Detail: the code</h3></div>
+      
+      <div class="fill col" data-fit><pre class="code mono" data-fit>.btn {
+  height: 48px;
+  padding: 0 20px;
+  font: 600 16px/1 var(--draft);
+  border-radius: 2px;
+}
+.btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}</pre><div class="copy">Same hand, same file. The drawing and the rule that renders it.</div></div>
+      <div class="tb" style="grid-template-columns:1fr 1.7fr 1.2fr;margin:0 -14px">
+    <div><small>Sheet</small><b style="font-size:18px">A-313</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Slide</small><b>3 of 3</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:10.125px;right:10.125px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">05-B-101-ai-slop <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">1</span><span style="font-size:10px">B-101</span></div><h2 class="h" data-fitx style="font-size:38px">Fix AI slop in web design</h2></div>
+      <div class="lede"><b>Before and after</b> · from the blog</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 104 62" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Before and after: a generic layout becomes a focused one">
+    <g fill="none" stroke="#121212" stroke-width="1"><rect x="1" y="4" width="42" height="54"/><rect x="61" y="4" width="42" height="54"/></g>
+    <g fill="#5A5954"><rect x="6" y="10" width="30" height="3"/><rect x="6" y="16" width="22" height="3"/><rect x="6" y="26" width="14" height="7"/><rect x="23" y="26" width="14" height="7"/><rect x="6" y="37" width="14" height="7"/><rect x="23" y="37" width="14" height="7"/></g>
+    <g fill="#121212"><rect x="66" y="12" width="30" height="5"/><rect x="66" y="21" width="24" height="2"/><rect x="66" y="34" width="20" height="9"/></g>
+    <path d="M47 31h10M53 27l4 4-4 4" fill="none" stroke="#121212" stroke-width="1.2"/></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">B-101</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>AI notes</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">06-C-101-automation <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">1</span><span style="font-size:10px">C-101</span></div><h2 class="h" data-fitx style="font-size:38px">Automation: one manual task, gone</h2></div>
+      
+      <div class="fill" data-fit><div class="hatch ph-box"><span>[project to be supplied]</span></div></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">C-101</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>Automate</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">07-B-102-feedback <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">2</span><span style="font-size:10px">B-102</span></div><h2 class="h" data-fitx style="font-size:38px">Give AI better design feedback</h2></div>
+      <div class="lede"><b>Struck: a vague note</b> · kept: two specific ones</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 104 58" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A vague prompt struck out in red above two numbered, specific notes">
+    <text x="4" y="20" font-family="Archivo" font-size="12" font-weight="700" fill="#5A5954">“make it premium”</text>
+    <path d="M3 16h98" stroke="#C21F17" stroke-width="1.6"/>
+    <g fill="#121212"><circle cx="9" cy="34" r="5" fill="none" stroke="#121212"/><rect x="19" y="32" width="70" height="3"/><circle cx="9" cy="49" r="5" fill="none" stroke="#121212"/><rect x="19" y="47" width="56" height="3"/></g>
+    <text x="7" y="37" font-family="Archivo" font-size="7" font-weight="700" fill="#121212">1</text><text x="7" y="52" font-family="Archivo" font-size="7" font-weight="700" fill="#121212">2</text></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">B-102</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>AI notes</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">08-A-102-spec <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">2</span><span style="font-size:10px">A-102</span></div><h2 class="h" data-fitx style="font-size:38px">How I spec a product before I draw it</h2></div>
+      <div class="lede"><b>Spec sheet</b> · labels left, decisions right</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 104 54" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A specification table: labels left, values right">
+    <g fill="none" stroke="#121212" stroke-width="1"><rect x="1" y="2" width="102" height="50"/><path d="M1 14h102M1 27h102M1 40h102M30 2v50"/></g>
+    <g fill="#121212"><rect x="5" y="7" width="20" height="2.5"/><rect x="5" y="20" width="16" height="2.5"/><rect x="5" y="33" width="20" height="2.5"/><rect x="5" y="45" width="12" height="2.5"/></g>
+    <g fill="#5A5954"><rect x="35" y="7" width="54" height="2.5"/><rect x="35" y="20" width="40" height="2.5"/><rect x="35" y="33" width="60" height="2.5"/><rect x="35" y="45" width="30" height="2.5"/></g></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">A-102</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>Spec</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">09-B-103-mini-system <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">post</span></figcaption><div class="stage" style="width:324px;height:405px"><div class="frame" style="width:432px;height:540px;transform:scale(0.75)">
+    <div class="sheetin" data-fit style="inset:14px;padding:18px 18px 0">
+      <div class="dt"><div class="bub" style="width:50px;height:50px;"><span style="font-size:16px">3</span><span style="font-size:10px">B-103</span></div><h2 class="h" data-fitx style="font-size:38px">Turn a site into a mini design system</h2></div>
+      <div class="lede"><b>Loose parts in, one component out</b> · from the blog</div>
+      <div class="fill" data-fit style="padding:14px 0"><svg viewBox="0 0 104 54" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Loose site parts on the left become a tidy component on the right">
+    <rect x="2" y="4" width="30" height="10" rx="5" fill="none" stroke="#5A5954"/>
+    <rect x="6" y="20" width="24" height="12" fill="#5A5954"/>
+    <rect x="2" y="38" width="34" height="9" rx="1" fill="none" stroke="#5A5954" stroke-dasharray="2 2"/>
+    <path d="M44 9l16 16M44 26h16M44 43l16-16M56 22l4 4-4 4" fill="none" stroke="#121212" stroke-width="1.1"/>
+    <rect x="66" y="18" width="36" height="16" rx="1.5" fill="#121212"/></svg></div>
+      <div class="tb" style="grid-template-columns:1.1fr 2fr 1.3fr;margin:0 -18px">
+    <div><small>Sheet</small><b style="font-size:18px">B-103</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Type</small><b>AI notes</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:13.5px;right:13.5px;top:0;bottom:0"></div></div></div></figure><figure style="margin:0"><figcaption style="font:600 12px/1.3 Archivo,sans-serif;color:#121212;margin-bottom:6px">X-A-301-reel-cover <span style="font:400 11px 'IBM Plex Mono',monospace;color:#5A5954">reel</span></figcaption><div class="stage" style="width:324px;height:576px"><div class="frame" style="width:378px;height:672px;transform:scale(0.8571428571428571)">
+    <div class="sheetin" data-fit style="inset:14px;padding:0">
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid #121212;font:600 10px/1 Archivo,sans-serif;color:#5A5954;text-align:center"><span style="padding:5px 0;">1</span><span style="padding:5px 0;border-left:1px solid #121212">2</span><span style="padding:5px 0;border-left:1px solid #121212">3</span><span style="padding:5px 0;border-left:1px solid #121212">4</span></div>
+      <div data-fit style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:0 22px;gap:18px">
+        <div class="bub" style="width:72px;height:72px;"><span style="font-size:22px">3</span><span style="font-size:12px">A-301</span></div>
+        <h2 class="h" data-fitx style="flex:none;font-size:50px">From the drawing to the pull request.</h2>
+        <div style="font:500 14px/1.45 'Public Sans',sans-serif;color:#34332F">One screen, from spec to pull request, by the same hand.</div>
+        <div style="display:flex;gap:8px;align-items:center;font:600 12px/1 Archivo,sans-serif;color:#121212"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg><span>Build log · <i style="font-weight:400;color:#5A5954">[length]</i></span></div>
+      </div>
+      <div class="tb" style="grid-template-columns:1fr 1.6fr 1.2fr;">
+    <div><small>Sheet</small><b style="font-size:18px">A-301</b></div>
+    <div><small>Drawn and built by</small><b>Y. Tsoref</b></div>
+    <div><small>Series</small><b>Detail</b></div>
+  </div>
+    </div>
+    <div class="safe" style="left:0;right:0;top:84px;bottom:84px"></div></div></div></figure></main><script>
+const cloud=function cloud(w, h, r) {
+  let d = 'M0 0';
+  const nx = Math.max(1, Math.round(w / (2 * r)));
+  const ny = Math.max(1, Math.round(h / (2 * r)));
+  const sx = w / nx;
+  const sy = h / ny;
+  for (let i = 0; i < nx; i++) d += ` a${sx / 2} ${sx / 2} 0 0 1 ${sx} 0`;
+  for (let i = 0; i < ny; i++) d += ` a${sy / 2} ${sy / 2} 0 0 1 0 ${sy}`;
+  for (let i = 0; i < nx; i++) d += ` a${sx / 2} ${sx / 2} 0 0 1 ${-sx} 0`;
+  for (let i = 0; i < ny; i++) d += ` a${sy / 2} ${sy / 2} 0 0 1 0 ${-sy}`;
+  return d + ' z';
+};
+function run(){
+  document.querySelectorAll('.rev').forEach(function(el){
+    var w=el.offsetWidth+10,h=el.offsetHeight+6,ns='http://www.w3.org/2000/svg';
+    var svg=document.createElementNS(ns,'svg'),p=document.createElementNS(ns,'path');
+    svg.setAttribute('width',w);svg.setAttribute('height',h);svg.style.left='-5px';svg.style.top='-3px';
+    p.setAttribute('d',cloud(w,h,Math.max(4,h/5)));p.setAttribute('fill','none');p.setAttribute('stroke','#C21F17');p.setAttribute('stroke-width','1.6');
+    p.setAttribute('transform','translate(0,0)');svg.appendChild(p);el.appendChild(svg);
+  });
+  var n=0;
+  document.querySelectorAll('[data-fitx]').forEach(function(el){
+    if(el.scrollWidth>el.clientWidth+2){el.classList.add('over');n++;}
+  });
+  document.querySelectorAll('[data-fit]').forEach(function(el){
+    if(el.scrollHeight>el.clientHeight+2||el.scrollWidth>el.clientWidth+2){el.classList.add('over');n++;}
+  });
+  document.documentElement.setAttribute('data-overflow',String(n));
+  document.documentElement.setAttribute('data-ready','1');
+}
+var want=['condensed 800 20px Archivo','600 12px Archivo','700 12px Archivo','500 12px Archivo','400 12px "Public Sans"','500 12px "Public Sans"','italic 400 12px "Public Sans"','400 12px "IBM Plex Mono"'];
+Promise.all(want.map(function(f){return document.fonts.load(f).catch(function(){})})).then(function(){return document.fonts.ready}).then(function(){requestAnimationFrame(run)});
+</script></body></html>
