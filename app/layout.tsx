@@ -15,18 +15,18 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.yantso.com"),
   title: {
-    default: "Yaniv Tsoref | Product Designer & Builder",
+    default: "Yaniv Tsoref | Product manager, designer and builder",
     template: "%s | Yaniv Tsoref",
   },
   description:
-    "Product designer and builder helping teams ship polished products, websites, ecommerce experiences, automations, and internal tools.",
+    "Yaniv Tsoref is a product manager, designer and builder with 18 years in product design. Available now, remote from Portugal.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Yaniv Tsoref | Product Designer & Builder",
+    title: "Yaniv Tsoref | Product manager, designer and builder",
     description:
-      "Product designer and builder helping teams ship polished products, websites, ecommerce experiences, automations, and internal tools.",
+      "Yaniv Tsoref is a product manager, designer and builder with 18 years in product design. Available now, remote from Portugal.",
     url: "https://www.yantso.com",
     siteName: "Yaniv Tsoref",
     locale: "en_US",
@@ -36,15 +36,15 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Yaniv Tsoref | Product Designer & Builder",
+        alt: "Yaniv Tsoref | Product manager, designer and builder",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yaniv Tsoref | Product Designer & Builder",
+    title: "Yaniv Tsoref | Product manager, designer and builder",
     description:
-      "Product designer and builder helping teams ship polished products, websites, ecommerce experiences, automations, and internal tools.",
+      "Yaniv Tsoref is a product manager, designer and builder with 18 years in product design. Available now, remote from Portugal.",
     images: ["/opengraph-image"],
   },
 };

@@ -20,7 +20,7 @@ export const workProjects: WorkProject[] = [
     image: "/assets/work_cards_imgs/wix_payments.png",
     variant: "light",
     highlight: "Over 282 million registered users worldwide",
-    href: "/case-studies/wix-coupons",
+    href: "/work/wix-payments",
     ctaLabel: "Coming soon",
   },
   {
@@ -77,7 +77,7 @@ export const workProjects: WorkProject[] = [
     image: "/assets/work_cards_imgs/parcela_ja.png",
     variant: "dark",
     highlight: "Operational payment workflow",
-    href: "/case-studies/parcela-ja",
+    href: "/work/parcela-ja",
   },
   {
     id: "mobile_odt",

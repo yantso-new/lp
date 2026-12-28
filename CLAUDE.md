@@ -26,13 +26,13 @@ npm run lint
 
 ### App Router Structure
 - Uses Next.js App Router (`app/` directory)
-- Single-page layout with section-based navigation
-- All sections are rendered on the main `app/page.tsx`
+- `app/(portfolio)`: home page and `/work/[slug]` case studies (content in `content/case-studies`)
+- `app/(site)`: blog and service pages, with the older dark look
 - Global layout in `app/layout.tsx` includes font loading and `SmoothScroll` component
 
 ### Component Organization
 - **`components/layout/`**: Layout components (navbar)
-- **`components/sections/`**: Page sections (hero, about, services, work, pricing, contact, logo-marquee, work-marquee)
+- **`components/sections/`**: Page sections for the service pages (contact, offer-work)
 - **`components/ui/`**: Reusable UI components (button, card, badge, separator, sheet, wave-background, smooth-scroll)
 - **`components/work/`**: Work-specific components (work-card)
 

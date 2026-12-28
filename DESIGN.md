@@ -1,5 +1,12 @@
 # Design foundations
 
+## Portfolio (home page and case studies)
+Lives in `app/(portfolio)`, with its own light look scoped under `.portfolio` in `portfolio.css`. The dark system below still applies to the blog and service pages.
+- Pale grey page `#f3f4f4`, tiles `#e4e5e5`, text `#121313`, secondary text `#5e6262`. Colour comes only from the product screens.
+- Inter Tight, 400 and 500. Headings are medium weight with tight tracking; captions are 15px, case study text 17px.
+- 12-column grid with uneven project tiles, 16px gaps and 3px corners. No borders, shadows, icons, arrows or motion.
+- Case studies are files in `content/case-studies`; `index.ts` sets the reading order. Screens live in `public/portfolio` and are shown with `<Screenshot>`, which needs each file's pixel size.
+
 ## Design intent
 A restrained, dark portfolio and editorial blog for Yaniv Tsoref. Match the existing Geist typography and neutral palette. Use generous whitespace and clear reading hierarchy. Sanity Studio uses its own editor UI, without the marketing footer or cookie banner.
 
