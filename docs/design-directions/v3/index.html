@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>yantso.com home page: three directions</title>
+<meta name="claude:search" content="Three home page design mockups for a product designer's portfolio, shown in tabs beside the current page. Switch between desktop and phone size, read what each one changes, and open any of them full size.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}body{margin:0;background:#1b1b1b;color:#f2f2f2;font:400 16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding:8px 16px;background:#1b1b1b;position:sticky;top:0;z-index:3}
+h1{font-size:16px;font-weight:500;margin:0}.set{display:flex;gap:4px}#size{margin-left:auto}
+button,.full{font:inherit;color:#b9b9b9;background:none;border:0;border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}button:hover,.full:hover{color:#fff}button[aria-pressed=true],button[aria-selected=true]{background:#f2f2f2;color:#111}.full{display:inline-flex;align-items:center}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#stage{margin:0 16px;display:flex;justify-content:center;overflow:hidden}#fit{overflow:hidden;border-radius:6px;background:#fff;position:relative}iframe{border:0;display:block;transform-origin:0 0;background:#fff}
+#notes{display:grid;grid-template-columns:5fr 4fr 4fr;gap:32px 48px;padding:36px 16px 64px;max-width:1480px;margin:auto}h2{font-size:32px;line-height:1.1;letter-spacing:-.03em;font-weight:500;margin:0 0 12px;text-wrap:balance}h3{font-size:16px;font-weight:500;margin:0 0 8px}p{margin:0 0 12px;max-width:62ch;color:#cfcfcf}ul{margin:0;padding-left:18px;color:#cfcfcf}li{margin-bottom:6px}a{color:#fff;text-underline-offset:.2em}
+@media(max-width:860px){#notes{grid-template-columns:1fr}#size{margin-left:0}header{position:static}}
+</style></head><body>
+<header><h1>yantso.com home page</h1><div class="set" id="tabs" role="tablist" aria-label="Directions"></div><div class="set" id="size" role="group" aria-label="Preview size"><button id="desk" type="button">Desktop</button><button id="phone" type="button">Phone</button><a class="full" id="full" target="_blank" rel="noopener">Full size</a></div></header>
+<div id="stage"><div id="fit"><iframe id="view" title="Mockup preview"></iframe></div></div>
+<main id="notes" aria-live="polite"></main>
+<script>
+{
+const m=(t,id,why)=>`<li><a href="https://mobbin.com/sites/sections/${id}" target="_blank" rel="noopener">${t}</a>: ${why}</li>`;
+const O=[
+{id:"a",tab:"A Refined",h:"A. The current site, finished",idea:"Same content, order, grid and typeface as today. This is the polish you asked for in its most direct form, and the smallest build.",
+ch:["Real work shows in the first screen, under a larger headline.","Each tile takes a quiet colour from its own product, in place of one grey.","Side-by-side tiles share one height, so captions line up.","Experience, roles and contact fill the page width.","Phones are framed in one shape and no longer cut off mid-screen on mobile."],
+rule:"Adds hairline rules in Experience, a sticky header and a small lift on hover. The current design notes say no borders and no motion.",
+refs:[m("Webflow case studies","d7619fc0-189a-4914-9196-c1dc936289fd","one flat colour per project tile"),m("metic.","44b198b5-3566-4296-9d4c-abb6b93abc02","big claim with a short text beside it")]},
+{id:"b",tab:"B Scenes",h:"B. One scene per project",idea:"Six projects, six full-screen colours. Each scene leads with the story line that is hidden inside the case study today, such as “Checking in a class when the signal drops”. The boldest of the three.",
+ch:["The first screen shows all six projects as colour strips. Hover widens one, click jumps to it.","Scenes slide over each other as you scroll on desktop. On phones they simply stack.","Role, tools and honest status sit next to every project.","Earlier work is no longer a separate group: all six get equal weight.","Geist typeface, to match your Instagram posts."],
+rule:"Strong colour and scroll movement replace the quiet grey page. It is also the longest page.",
+refs:[m("Pentagram, home","21fcb0a7-5769-483c-aa47-9841911d884c","full-width work before any selling"),m("Pentagram, Past as Prologue","a8d4a939-78d8-4065-b319-a42d2a7d6129","tall project panels side by side"),m("Mural","2385468d-bbbc-451c-87f1-e528b9151471","flat colour fields behind product screens")]},
+{id:"c",tab:"C Three roles",h:"C. The claim, then the evidence",idea:"You say you are a product manager, designer and builder. This page proves each one in turn, with real decisions from your case studies. Best for someone hiring who asks “which of the three are you?”",
+ch:["You are in the first screen. The three roles in the headline are links to their chapters.","Each chapter shows two or three decisions, copied word for word from the case studies.","The builder chapter has a working template switcher from IndieHost Builder.","All nine projects follow as one compact list.","Warm white, the light look you approved for Instagram."],
+rule:"Projects appear inside the argument, so there is less big imagery than in A or B. The portrait file is only 384 px wide: a larger original is needed to build this.",
+refs:[m("metic.","44b198b5-3566-4296-9d4c-abb6b93abc02","person and claim first, “I do both” as the point"),m("Analogue","8e1d64b0-7c88-4989-b510-515186fc2b75","compact project list with small thumbnails")]},
+{id:"now",tab:"Today",h:"The live page, for comparison",idea:"A picture of yantso.com on 31 December 2026.",ch:["The first screen is mostly empty: only the top of one project shows.","Every tile is the same grey, so projects blur together.","Tiles start and end at different places without a clear reason.","The left half of Experience and roles is empty."],rule:"",refs:[]}];
+const $=i=>document.getElementById(i);let cur=O[0],phone=innerWidth<600;
+$("tabs").innerHTML=O.map(o=>`<button type="button" role="tab" id="tab-${o.id}">${o.tab}</button>`).join("");
+const fit=()=>{const w=$("stage").clientWidth,av=Math.max(420,innerHeight-78),W=phone?390:1440,k=Math.min(1,w/W),h=Math.min(av,(phone?844:Math.max(900,av))*k),v=$("view");v.style.width=W+"px";v.style.height=h/k+"px";v.style.transform=`scale(${k})`;$("fit").style.width=W*k+"px";$("fit").style.height=h+"px"};
+const show=()=>{const src=cur.id+(cur.id==="now"&&phone?"-phone":"")+".html";if($("view").getAttribute("src")!==src)$("view").src=src;$("full").href=src;O.forEach(o=>$("tab-"+o.id).setAttribute("aria-selected",o===cur));$("desk").setAttribute("aria-pressed",!phone);$("phone").setAttribute("aria-pressed",phone);
+$("notes").innerHTML=`<div><h2>${cur.h}</h2><p>${cur.idea}</p>${cur.rule?`<h3>The trade</h3><p>${cur.rule}</p>`:""}</div><div><h3>${cur.id==="now"?"What holds it back":"What changes"}</h3><ul>${cur.ch.map(x=>`<li>${x}</li>`).join("")}</ul></div>${cur.refs.length?`<div><h3>Borrowed from Mobbin</h3><ul>${cur.refs.join("")}</ul></div>`:""}`;fit()};
+const go=()=>{cur=O.find(o=>"#"+o.id===location.hash)||O[0];show()};
+O.forEach(o=>$("tab-"+o.id).onclick=()=>{history.replaceState(null,"","#"+o.id);cur=o;show()});$("desk").onclick=()=>{phone=false;show()};$("phone").onclick=()=>{phone=true;show()};
+addEventListener("hashchange",go);addEventListener("resize",fit);go();
+}
+</script></body></html>
