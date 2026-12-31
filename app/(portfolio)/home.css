@@ -12,9 +12,6 @@
   .tint-eka {
     background: #dde3b4;
   }
-  .tint-indiehost {
-    background: #e6c9a6;
-  }
   .tint-parcela-ja {
     background: #10324f;
   }
@@ -79,7 +76,7 @@
   /* Set in vw, like the phones, so the phones always run past the bottom edge. */
   .shelf {
     display: grid;
-    grid-template-columns: 1fr 1fr 1.6fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     height: 34vw;
     margin: 0 calc(var(--gutter) * -1);
     padding: 0;
@@ -108,12 +105,8 @@
   }
   .shelf img {
     flex: none;
-    width: 64%;
+    width: 52%;
     border-radius: 9% / 4.3%;
-  }
-  .shelf .tint-indiehost img {
-    width: 80%;
-    border-radius: 4px;
   }
 
   /* Sections */
@@ -155,7 +148,7 @@
   .project-mobileodt {
     grid-column: 1/6;
   }
-  .project-indiehost,
+  .project-parcela-ja,
   .project-eco-dome,
   .project-wix-payments {
     grid-column: 6/13;
@@ -174,14 +167,15 @@
     height: clamp(380px, 50vw, 900px);
     padding-left: clamp(16px, 5vw, 88px);
   }
+  /* Side by side, so the phone never covers the product page's price and button. */
   .window-phone .window {
-    width: 80%;
+    width: 71%;
   }
   .window-phone .phone {
     position: absolute;
-    right: clamp(16px, 5vw, 88px);
+    right: clamp(16px, 3vw, 56px);
     bottom: -4%;
-    width: 21%;
+    width: 19%;
   }
   .pair {
     gap: clamp(16px, 2.6vw, 44px);
@@ -200,14 +194,14 @@
   }
   .trio {
     align-items: flex-end;
-    gap: clamp(12px, 4.4vw, 72px);
+    gap: clamp(12px, 2.4vw, 40px);
   }
   .trio .phone {
-    width: 19%;
+    width: 25%;
     margin-bottom: -5%;
   }
   .trio .phone:nth-child(2) {
-    width: 26%;
+    width: 33%;
     margin-bottom: -15%;
   }
   .single-window {
@@ -215,16 +209,6 @@
   }
   .single-window .window {
     width: 100%;
-  }
-  /* A whole template page, started near the top of the tile and left to run off the bottom. */
-  .page-tile {
-    align-items: flex-start;
-  }
-  .page-tile img {
-    flex: none;
-    width: 76%;
-    margin-top: clamp(24px, 4vw, 72px);
-    border-radius: 4px;
   }
   .handheld img {
     width: auto;
@@ -381,9 +365,6 @@
     .shelf li:nth-child(3) img {
       animation-delay: 0.1s;
     }
-    .shelf li:nth-child(4) img {
-      animation-delay: 0.15s;
-    }
     .project .tile img {
       transition: translate 0.7s cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -424,11 +405,10 @@
   }
   @media (max-width: 1000px) {
     .shelf {
-      grid-template-columns: repeat(3, 1fr);
       height: 50vw;
     }
-    .shelf .tint-indiehost {
-      display: none;
+    .shelf img {
+      width: 64%;
     }
     .experience {
       grid-column: 1/-1;
@@ -455,16 +435,14 @@
       height: 400px;
     }
     .window-phone {
-      height: 300px;
-      padding-left: 16px;
+      height: 270px;
+      padding-inline: 16px;
     }
     .window-phone .window {
-      width: 88%;
-      margin-top: -28px;
+      width: 100%;
     }
     .window-phone .phone {
-      right: 16px;
-      width: 30%;
+      display: none;
     }
     .single-window {
       height: 290px;

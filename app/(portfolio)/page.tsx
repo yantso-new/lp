@@ -50,25 +50,19 @@ export default function Home() {
           <li className="tint-evervida">
             <a href="https://www.evervida.eu/" target="_blank" rel="noopener">
               Evervida<span className="sr-only"> (opens in a new tab)</span>
-              <Screenshot priority name="ev-product" alt="" sizes="(max-width: 760px) 34vw, 280px" />
+              <Screenshot priority name="ev-phone" alt="" sizes="(max-width: 760px) 34vw, (max-width: 1000px) 22vw, 18vw" />
             </a>
           </li>
           <li className="tint-eka">
             <Link href="/work/eka">
               Eka
-              <Screenshot priority name="eka-door" alt="" sizes="(max-width: 760px) 34vw, 280px" />
-            </Link>
-          </li>
-          <li className="tint-indiehost">
-            <Link href="/work/indiehost">
-              IndieHost Builder
-              <Screenshot name="ih-page-top" alt="" sizes="(max-width: 1000px) 1px, 30vw" />
+              <Screenshot priority name="eka-door" alt="" sizes="(max-width: 760px) 34vw, (max-width: 1000px) 22vw, 18vw" />
             </Link>
           </li>
           <li className="tint-parcela-ja">
             <Link href="/work/parcela-ja">
               Parcela Já
-              <Screenshot priority name="pj-home" alt="" sizes="(max-width: 760px) 34vw, 280px" />
+              <Screenshot priority name="pj-home" alt="" sizes="(max-width: 760px) 34vw, (max-width: 1000px) 22vw, 18vw" />
             </Link>
           </li>
         </ul>
@@ -86,8 +80,8 @@ export default function Home() {
             <div className="tile window-phone tint-evervida">
               <Screenshot
                 className="window"
-                name="ev-home"
-                alt="Evervida home page: a black wood coffee table in a warm living room"
+                name="ev-page"
+                alt="Evervida product page for a rustic side table, with photos beside a pool, the price and Add To Cart"
                 sizes="(max-width: 760px) 90vw, 1100px"
               />
               <Screenshot
@@ -111,15 +105,6 @@ export default function Home() {
                 name="eka-date"
                 alt="New class form with Tuesday and 18:00 chosen"
                 sizes="300px"
-              />
-            </div>
-          </WorkLink>
-          <WorkLink slug="indiehost">
-            <div className="tile page-tile tint-indiehost">
-              <Screenshot
-                name="ih-page-top"
-                alt="The top of a rental website made with IndieHost Builder, in the Coastal template"
-                sizes="(max-width: 760px) 76vw, 600px"
               />
             </div>
           </WorkLink>
