@@ -1,0 +1,530 @@
+/* The home page. Shared rules (header, footer, links, case studies) are in portfolio.css. */
+.portfolio .home {
+  font-size: 16px;
+
+  /* One quiet colour per product, used behind its screens in the hero and in its tile. */
+  .tint-evervida {
+    background: #3b5548;
+  }
+  .tint-eka {
+    background: #dde3b4;
+  }
+  .tint-indiehost {
+    background: #e6c9a6;
+  }
+  .tint-parcela-ja {
+    background: #10324f;
+  }
+  .tint-concierge {
+    background: #c5dede;
+  }
+  .tint-eco-dome {
+    background: #d8c9d6;
+  }
+  .tint-mobileodt {
+    background: #d8d6ec;
+  }
+  .tint-wix-payments {
+    background: #c3d8e8;
+  }
+  .tint-fk {
+    background: #d9d8f1;
+  }
+  .tint-hyper {
+    background: #dfe3ee;
+  }
+
+  .phone {
+    flex: none;
+    aspect-ratio: 9/19.2;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 9% / 4.3%;
+    background: #fff;
+  }
+  .window {
+    border-radius: 4px;
+  }
+
+  /* Hero: fills the first screen, headline above a full-width shelf of products. */
+  .hero {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    height: calc(100svh - 60px);
+    min-height: 560px;
+    /* Keeps the phones long enough to reach the bottom edge on tall screens. */
+    max-height: calc(56vw + 56px);
+  }
+  .hero-text {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px 16px;
+    align-items: end;
+    padding-block: clamp(32px, 3.4vw, 60px) clamp(32px, 3.2vw, 56px);
+  }
+  h1 {
+    grid-column: 1/10;
+    max-width: none;
+    font-size: clamp(44px, 6.3vw, 120px);
+    line-height: 0.96;
+  }
+  .hero-side {
+    grid-column: 10/13;
+    font-size: 17px;
+  }
+  .hero-side p:first-child {
+    color: var(--muted);
+  }
+  .hero-side .links {
+    gap: 0 24px;
+    margin-bottom: -10px;
+    padding-top: 6px;
+  }
+  .shelf {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.55fr 1fr 1fr;
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 0;
+    list-style: none;
+  }
+  .shelf li {
+    min-width: 0;
+    overflow: hidden;
+  }
+  .shelf a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(12px, 1.4vw, 24px);
+    height: 100%;
+    padding: 14px clamp(12px, 1.4vw, 24px) 0;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .shelf a:focus-visible {
+    outline-offset: -6px;
+  }
+  .shelf .tint-evervida,
+  .shelf .tint-parcela-ja {
+    color: #fff;
+  }
+  .shelf img {
+    flex: none;
+    width: 100%;
+    border-radius: 9% / 4.3%;
+  }
+  .shelf .tint-indiehost img {
+    align-self: flex-start;
+    width: auto;
+    max-width: none;
+    height: 86%;
+    border-radius: 4px;
+  }
+  .shelf .tint-mobileodt img {
+    width: 92%;
+    border-radius: 0;
+  }
+
+  /* Sections */
+  > section {
+    padding-top: clamp(88px, 10vw, 168px);
+    scroll-margin-top: calc(-1 * clamp(56px, 7vw, 120px));
+  }
+  > section:last-child {
+    padding-bottom: clamp(104px, 12vw, 200px);
+  }
+  h2 {
+    margin-bottom: clamp(24px, 2.6vw, 40px);
+    font-size: clamp(28px, 2.8vw, 44px);
+    font-weight: 500;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0 16px;
+  }
+  .columns > h2 {
+    grid-column: 1/5;
+  }
+
+  /* Projects */
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: clamp(48px, 5vw, 80px) 16px;
+  }
+  .project {
+    grid-column: 1/-1;
+    text-decoration: none;
+  }
+  .project-eka,
+  .project-concierge,
+  .project-mobileodt {
+    grid-column: 1/6;
+  }
+  .project-indiehost,
+  .project-eco-dome,
+  .project-wix-payments {
+    grid-column: 6/13;
+  }
+  .tile {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: clamp(360px, 43vw, 760px);
+    overflow: hidden;
+    border-radius: 4px;
+  }
+  .window-phone {
+    justify-content: flex-start;
+    height: clamp(380px, 50vw, 900px);
+    padding-left: clamp(16px, 5vw, 88px);
+  }
+  .window-phone .window {
+    width: 80%;
+  }
+  .window-phone .phone {
+    position: absolute;
+    right: clamp(16px, 5vw, 88px);
+    bottom: -4%;
+    width: 21%;
+  }
+  .pair {
+    gap: clamp(12px, 1.8vw, 28px);
+  }
+  .pair .phone {
+    width: min(41%, 290px);
+  }
+  .project-eka .phone {
+    aspect-ratio: 9/20;
+  }
+  /* These two screens are cropped below the status bar, so they get a shorter frame and room at the top. */
+  .project-concierge .phone {
+    aspect-ratio: 9/18.4;
+    object-fit: contain;
+    padding-top: clamp(10px, 1.1vw, 18px);
+  }
+  .trio {
+    align-items: flex-end;
+    gap: clamp(12px, 4.4vw, 72px);
+  }
+  .trio .phone {
+    width: 19%;
+    margin-bottom: -5%;
+  }
+  .trio .phone:nth-child(2) {
+    width: 26%;
+    margin-bottom: -15%;
+  }
+  .single-window {
+    padding-inline: clamp(16px, 3.4vw, 56px);
+  }
+  .single-window .window {
+    width: 100%;
+  }
+  .windows .window {
+    position: absolute;
+  }
+  .windows .window:first-child {
+    top: 9%;
+    left: 6%;
+    width: 76%;
+  }
+  .windows .window:last-child {
+    right: 6%;
+    bottom: 9%;
+    width: 62%;
+  }
+  .handheld img {
+    width: auto;
+    height: 84%;
+  }
+  .caption {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px 16px;
+    padding-top: 14px;
+  }
+  .caption h3,
+  .more-work h3 {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  .status {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 1px 8px;
+    border-radius: 4px;
+    background: #dfe1e1;
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .role,
+  .summary,
+  .more-work p,
+  .experience dd,
+  .roles dd,
+  .roles-intro,
+  .bio {
+    color: var(--muted);
+  }
+  .summary {
+    grid-column: 1/-1;
+    max-width: 36em;
+  }
+  .visit {
+    grid-column: 1/-1;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+  }
+  .more-work {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 16px;
+  }
+  .more-work .tile {
+    height: clamp(260px, 29vw, 500px);
+  }
+  .more-work h3 {
+    margin-top: 14px;
+  }
+  .cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .one .phone {
+    height: 88%;
+    width: auto;
+  }
+  .bleed {
+    justify-content: flex-start;
+    padding-left: clamp(20px, 2.4vw, 40px);
+  }
+  .bleed .window {
+    width: 135%;
+    max-width: none;
+  }
+
+  /* Experience, roles, about */
+  .experience {
+    grid-column: 5/13;
+    font-size: 18px;
+  }
+  .experience > div {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr) 6em;
+    gap: 0 16px;
+    padding-block: 15px;
+    border-top: 1px solid var(--line);
+  }
+  .experience > div:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  dt {
+    font-weight: 500;
+  }
+  .years {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .roles-intro {
+    grid-column: 5/13;
+    max-width: 38em;
+    margin-bottom: clamp(40px, 4vw, 64px);
+    font-size: 18px;
+    color: inherit;
+  }
+  .roles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 16px;
+    font-size: 17px;
+  }
+  .roles dt {
+    margin-bottom: 10px;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+  }
+  .roles dd {
+    max-width: 25em;
+  }
+  .about {
+    align-items: end;
+  }
+  .about img {
+    grid-column: 1/4;
+    width: 100%;
+    border-radius: 4px;
+    filter: grayscale(1);
+  }
+  .about > div {
+    grid-column: 5/13;
+  }
+  .statement {
+    font-size: clamp(28px, 3.3vw, 56px);
+    font-weight: 500;
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .bio {
+    max-width: 38em;
+    margin-top: 28px;
+    font-size: 17px;
+  }
+
+  /* Motion: the shelf rises once on load, and screens lift a little on hover. */
+  @media (prefers-reduced-motion: no-preference) {
+    .shelf img {
+      animation: shelf-rise 1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+      transition: translate 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .shelf li:nth-child(2) img {
+      animation-delay: 0.05s;
+    }
+    .shelf li:nth-child(3) img {
+      animation-delay: 0.1s;
+    }
+    .shelf li:nth-child(4) img {
+      animation-delay: 0.15s;
+    }
+    .shelf li:nth-child(5) img {
+      animation-delay: 0.2s;
+    }
+    .project .tile img {
+      transition: translate 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @media (hover: hover) {
+      .shelf a:hover img,
+      .project:hover .tile img {
+        translate: 0 -10px;
+      }
+      .project:hover .tile img:nth-child(2) {
+        transition-delay: 0.04s;
+      }
+      .project:hover .tile img:nth-child(3) {
+        transition-delay: 0.08s;
+      }
+    }
+  }
+  .shelf a:hover,
+  .project:hover h3 {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  @media (max-width: 1000px) {
+    h1,
+    .hero-side {
+      grid-column: 1/-1;
+    }
+    h1 {
+      max-width: 11em;
+    }
+    .hero-side {
+      max-width: 36em;
+    }
+    .caption {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hero {
+      height: auto;
+      min-height: 0;
+      max-height: none;
+    }
+    .shelf {
+      grid-template-columns: repeat(4, 1fr);
+      height: 50vw;
+    }
+    .shelf .tint-indiehost {
+      display: none;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero-text {
+      padding-block: 28px 32px;
+      gap: 20px;
+    }
+    .shelf {
+      grid-template-columns: repeat(3, 1fr);
+      height: 70vw;
+    }
+    .shelf .tint-mobileodt {
+      display: none;
+    }
+    .project,
+    .columns > h2,
+    .experience,
+    .roles-intro,
+    .about > div {
+      grid-column: 1/-1;
+    }
+    .tile {
+      height: 400px;
+    }
+    .window-phone {
+      height: 300px;
+      padding-left: 16px;
+    }
+    .window-phone .window {
+      width: 88%;
+      margin-top: -28px;
+    }
+    .window-phone .phone {
+      right: 16px;
+      width: 30%;
+    }
+    .single-window {
+      height: 290px;
+    }
+    .windows {
+      height: 330px;
+    }
+    .pair .phone {
+      width: 43%;
+    }
+    .trio {
+      height: 330px;
+    }
+    .trio .phone,
+    .trio .phone:nth-child(2) {
+      width: 43%;
+      margin-bottom: -14%;
+    }
+    .trio .phone:first-child {
+      display: none;
+    }
+    .more-work,
+    .roles {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .more-work .tile {
+      height: 300px;
+    }
+    .experience {
+      font-size: 17px;
+    }
+    .experience > div {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    .experience dd:nth-of-type(1) {
+      grid-column: 1/-1;
+      grid-row: 2;
+    }
+    .about img {
+      grid-column: 1/8;
+      margin-bottom: 28px;
+    }
+  }
+}
+@keyframes shelf-rise {
+  from {
+    transform: translateY(22%);
+  }
+}

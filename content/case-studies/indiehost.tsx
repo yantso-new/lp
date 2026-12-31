@@ -7,6 +7,7 @@ export const indiehost: CaseStudy = {
   title: "A website for a rental home, from one link",
   summary: "Paste an Airbnb link and get a website for your rental home.",
   role: "Product, design and build, 2026",
+  status: "Work in progress",
   facts: [
     ["Role", "Product, design and build"],
     ["When", "December 2026"],

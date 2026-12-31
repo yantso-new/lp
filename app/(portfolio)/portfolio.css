@@ -2,11 +2,18 @@
 html:has(.portfolio) {
   color-scheme: light;
   background: #f3f4f4;
-  scroll-padding-top: 24px;
+  scroll-padding-top: 80px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.portfolio) {
+    scroll-behavior: smooth;
+  }
 }
 .portfolio {
-  --gutter: clamp(16px, 3vw, 48px);
+  --gutter: clamp(16px, 2.8vw, 48px);
   --tile: #e4e5e5;
+  --muted: #5a5e5e;
+  --line: #d5d8d8;
   min-height: 100vh;
   padding-inline: var(--gutter);
   overflow-x: clip;
@@ -17,6 +24,10 @@ html:has(.portfolio) {
     system-ui,
     sans-serif;
   -webkit-font-smoothing: antialiased;
+  ::selection {
+    background: #121313;
+    color: #f3f4f4;
+  }
   img {
     display: block;
     max-width: 100%;
@@ -26,8 +37,7 @@ html:has(.portfolio) {
     outline: 2px solid;
     outline-offset: 3px;
   }
-  p,
-  .summary {
+  p {
     text-wrap: pretty;
   }
   h1,
@@ -57,8 +67,7 @@ html:has(.portfolio) {
     text-decoration: none;
     padding-block: 12px;
   }
-  header a:hover,
-  a:hover .caption b {
+  header a:hover {
     text-decoration: underline;
     text-underline-offset: 0.2em;
     text-decoration-thickness: 1px;
@@ -66,20 +75,6 @@ html:has(.portfolio) {
   h1,
   h2 {
     text-wrap: balance;
-  }
-  .caption,
-  .caption b,
-  .caption .summary,
-  .caption .role,
-  .tile {
-    display: block;
-  }
-  .caption b,
-  dt {
-    font-weight: inherit;
-  }
-  .years {
-    font-variant-numeric: tabular-nums;
   }
   .links {
     display: flex;
@@ -89,111 +84,21 @@ html:has(.portfolio) {
     padding-block: 10px;
   }
   header {
-    padding-block: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    margin-inline: calc(var(--gutter) * -1);
+    padding: 6px var(--gutter);
+    background: #f3f4f4;
+    font-size: 16px;
     font-weight: 500;
   }
-  .hero {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 20px 16px;
-    padding-block: clamp(72px, 11vw, 190px) clamp(72px, 8vw, 136px);
-  }
   h1 {
-    grid-column: 1/8;
     font-size: clamp(36px, 4.3vw, 68px);
     font-weight: 500;
     line-height: 1.02;
     letter-spacing: -0.04em;
     max-width: 9em;
-  }
-  .hero p {
-    font-size: 17px;
-  }
-  .intro-main {
-    grid-column: 8/11;
-  }
-  .intro-side {
-    grid-column: 11/13;
-    color: #5e6262;
-  }
-  .intro-main,
-  .intro-side {
-    align-self: start;
-    margin-top: clamp(28px, 4vw, 72px);
-  }
-  .intro-main {
-    grid-column: 7/10;
-  }
-  .intro-side {
-    grid-column: 10/13;
-  }
-  .section {
-    padding-bottom: clamp(96px, 11vw, 190px);
-  }
-  .section h2 {
-    font-size: clamp(24px, 2.1vw, 32px);
-    font-weight: 500;
-    line-height: 1.05;
-    letter-spacing: -0.03em;
-    margin-bottom: clamp(24px, 2.6vw, 40px);
-  }
-  .work-grid {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: clamp(48px, 6vw, 104px) 16px;
-    align-items: start;
-  }
-  .work-grid a {
-    text-decoration: none;
-  }
-  .tile {
-    display: flex;
-    justify-content: center;
-    overflow: hidden;
-    background: var(--tile);
-    border-radius: 3px;
-  }
-  .caption {
-    padding-top: 12px;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 0 16px;
-  }
-  .caption b,
-  .more-work h3,
-  dt {
-    font-weight: 500;
-  }
-  .caption .summary {
-    grid-column: 1/-1;
-    grid-row: 2;
-    max-width: 34em;
-  }
-  .caption .role,
-  .caption .summary,
-  .more-work p,
-  .roles dd,
-  .experience dd,
-  .bio {
-    color: #5e6262;
-  }
-  .place-eka {
-    grid-column: 1/-1;
-  }
-  .place-concierge {
-    grid-column: 1/6;
-  }
-  .place-indiehost {
-    grid-column: 6/13;
-  }
-  .place-parcela-ja {
-    grid-column: 3/13;
-  }
-  .place-mobileodt {
-    grid-column: 1/6;
-  }
-  .place-wix-payments {
-    grid-column: 6/13;
   }
   .phones {
     height: clamp(300px, 46vw, 740px);
@@ -201,7 +106,6 @@ html:has(.portfolio) {
     padding-top: clamp(28px, 5vw, 84px);
   }
   .phones img,
-  .pair-phones img,
   .single img {
     border-radius: clamp(10px, 1.4vw, 22px);
     align-self: flex-start;
@@ -209,16 +113,6 @@ html:has(.portfolio) {
   }
   .phones img {
     width: clamp(96px, 20vw, 320px);
-  }
-  .pair-phones {
-    height: clamp(340px, 44vw, 700px);
-    gap: clamp(10px, 1.6vw, 24px);
-    padding: 16px;
-    align-items: center;
-  }
-  .pair-phones img {
-    width: min(45%, 290px);
-    align-self: center;
   }
   .screen {
     aspect-ratio: 16/11;
@@ -236,119 +130,34 @@ html:has(.portfolio) {
     height: 86%;
     width: auto;
   }
-  .more-work {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 40px 16px;
-  }
-  .more-work .tile {
-    height: clamp(220px, 27vw, 420px);
-    aspect-ratio: auto;
-  }
-  .cover img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
   .single {
     padding-top: 32px;
   }
   .single img {
     width: min(48%, 200px);
   }
-  .more-work .screen {
-    padding: clamp(16px, 2vw, 32px);
-  }
-  .more-work h3 {
-    font-size: inherit;
-    margin-top: 12px;
-  }
-  section.section:not(:has(.more-work)) {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 0 16px;
-  }
-  section.section > h2 {
-    grid-column: 1/7;
-  }
-  section.section > dl,
-  .about > div {
-    grid-column: 7/13;
-  }
-  .experience > div {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) 6em;
-    gap: 0 16px;
-    padding-bottom: 14px;
-  }
-  .years {
-    text-align: right;
-  }
-  .roles > div {
-    display: grid;
-    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
-    gap: 0 16px;
-    padding-bottom: 28px;
-  }
-  .about img {
-    grid-column: 1/4;
-    width: 100%;
-    border-radius: 3px;
-    filter: grayscale(1);
-  }
-  .statement {
-    font-size: clamp(22px, 2.1vw, 32px);
-    font-weight: 500;
-    line-height: 1.15;
-    letter-spacing: -0.03em;
-  }
-  .bio {
-    margin-top: 24px;
-    max-width: 36em;
-  }
   footer {
     padding-bottom: 28px;
   }
   footer h2 {
-    font-size: clamp(36px, 4.3vw, 68px);
+    font-size: clamp(40px, 5.9vw, 96px);
     font-weight: 500;
-    line-height: 1.02;
+    line-height: 0.98;
     letter-spacing: -0.04em;
-    max-width: 9em;
+    max-width: 10em;
   }
   footer .links {
-    gap: 0 28px;
-    margin-top: 24px;
-    font-size: 18px;
+    gap: 0 32px;
+    margin-top: 28px;
+    font-size: clamp(20px, 1.7vw, 26px);
   }
   footer small {
     display: block;
-    font-size: inherit;
-    margin-top: clamp(56px, 8vw, 130px);
-    color: #5e6262;
+    font-size: 16px;
+    margin-top: clamp(56px, 7vw, 112px);
+    color: var(--muted);
   }
   @media (max-width: 760px) {
-    h1,
-    .intro-main,
-    .intro-side,
-    .work-grid > a,
-    section.section > h2,
-    section.section > dl,
-    .about > div {
-      grid-column: 1/-1 !important;
-    }
-    .intro-main {
-      margin-top: 12px;
-    }
-    .intro-side {
-      margin-top: 0;
-    }
-    .caption {
-      grid-template-columns: 1fr;
-    }
-    .caption .summary {
-      grid-row: auto;
-    }
     .phones {
       gap: 10px;
       justify-content: flex-start;
@@ -356,26 +165,6 @@ html:has(.portfolio) {
     }
     .phones img {
       width: 46%;
-    }
-    .more-work {
-      grid-template-columns: 1fr;
-    }
-    .more-work .tile {
-      height: 260px;
-    }
-    .experience > div {
-      grid-template-columns: minmax(0, 1fr) auto;
-    }
-    .experience dd:nth-of-type(1) {
-      grid-column: 1/-1;
-      grid-row: 2;
-    }
-    .roles > div {
-      grid-template-columns: 1fr;
-    }
-    .about img {
-      grid-column: 1/7;
-      margin-bottom: 24px;
     }
   }
 
@@ -396,7 +185,7 @@ html:has(.portfolio) {
   figcaption,
   .decisions p,
   .steps span {
-    color: #5e6262;
+    color: var(--muted);
   }
   .facts dt {
     font-weight: 400;
@@ -406,7 +195,7 @@ html:has(.portfolio) {
     justify-content: center;
     overflow: hidden;
     background: var(--tile);
-    border-radius: 3px;
+    border-radius: 4px;
   }
   .frame.phones {
     gap: clamp(12px, 4vw, 64px);
@@ -441,7 +230,7 @@ html:has(.portfolio) {
     width: auto;
   }
   .wide-image {
-    border-radius: 3px;
+    border-radius: 4px;
     width: 100%;
     aspect-ratio: 16/10;
     object-fit: cover;
@@ -509,7 +298,7 @@ html:has(.portfolio) {
   }
   .three-up img {
     width: 100%;
-    border-radius: 3px;
+    border-radius: 4px;
   }
   figcaption {
     margin-top: 12px;
@@ -525,7 +314,7 @@ html:has(.portfolio) {
   }
   .steps li {
     background: var(--tile);
-    border-radius: 3px;
+    border-radius: 4px;
     padding: 16px 16px clamp(28px, 5vw, 80px);
   }
   .steps b {
@@ -551,7 +340,7 @@ html:has(.portfolio) {
   .scores span {
     display: block;
     margin-top: 8px;
-    color: #5e6262;
+    color: var(--muted);
   }
   .case-nav {
     display: flex;
