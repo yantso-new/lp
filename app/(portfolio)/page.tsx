@@ -62,7 +62,7 @@ export default function Home() {
           <li className="tint-indiehost">
             <Link href="/work/indiehost">
               IndieHost Builder
-              <Screenshot name="ih-page" alt="" sizes="(max-width: 1000px) 1px, 30vw" />
+              <Screenshot name="ih-page-top" alt="" sizes="(max-width: 1000px) 1px, 30vw" />
             </Link>
           </li>
           <li className="tint-parcela-ja">
@@ -117,8 +117,8 @@ export default function Home() {
           <WorkLink slug="indiehost">
             <div className="tile page-tile tint-indiehost">
               <Screenshot
-                name="ih-page"
-                alt="A full rental website made with IndieHost Builder, in the Coastal template"
+                name="ih-page-top"
+                alt="The top of a rental website made with IndieHost Builder, in the Coastal template"
                 sizes="(max-width: 760px) 76vw, 600px"
               />
             </div>

@@ -24,6 +24,7 @@ const sizes = {
   "ih-landing": [1424, 900],
   "ih-dome-noir": [1424, 900],
   "ih-page": [1424, 9879],
+  "ih-page-top": [1424, 2800],
   "ih-progress": [1280, 800],
   "ih-dome-sanctuary": [1424, 900],
   nanit: [1200, 900],

@@ -74,8 +74,8 @@ export const indiehost: CaseStudy = {
           <Screenshot name="ih-dome-noir" alt="The same website in the Noir template" />
         </div>
         <figcaption>
-          One set of content in three templates. The photos are of my own dome. The name, hosts, rating and
-          reviews are sample data.
+          One set of content in three templates. The photos are of my own dome. All the text, including the
+          rating and reviews, is sample data.
         </figcaption>
       </figure>
       <figure className="after-text">
@@ -86,7 +86,7 @@ export const indiehost: CaseStudy = {
             sizes="(max-width: 760px) 90vw, 800px"
           />
         </div>
-        <figcaption>The Coastal template, the whole page.</figcaption>
+        <figcaption>The Coastal template, the whole page. The text, rating and reviews are sample data.</figcaption>
       </figure>
       <figure className="after-text">
         <div className="frame screen lead-frame">
