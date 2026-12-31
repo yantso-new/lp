@@ -305,7 +305,11 @@ export default function Home() {
         <Screenshot name="yaniv" alt="Portrait of Yaniv Tsoref" sizes="384px" />
         <div>
           <p className="statement">
-            Design goes faster when I help decide how the product gets built.
+            Launch sooner, spend less, and get a product people want to use.
+          </p>
+          <p className="statement-support">
+            I see the full picture, from business goal to working product, so problems get caught before they
+            cost you.
           </p>
           <p className="bio">
             I live in Lagos, Portugal, and work in English and Hebrew. I build with React, Next.js and AI
