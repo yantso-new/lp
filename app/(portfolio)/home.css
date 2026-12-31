@@ -344,6 +344,13 @@
     letter-spacing: -0.035em;
     text-wrap: balance;
   }
+  .statement-support {
+    max-width: 30em;
+    margin-top: 24px;
+    font-size: 21px;
+    line-height: 1.45;
+    text-wrap: pretty;
+  }
   .bio {
     max-width: 38em;
     margin-top: 40px;
