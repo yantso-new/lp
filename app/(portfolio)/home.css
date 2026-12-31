@@ -112,11 +112,7 @@
     border-radius: 9% / 4.3%;
   }
   .shelf .tint-indiehost img {
-    align-self: flex-start;
-    width: auto;
-    max-width: none;
-    height: 72%;
-    margin-left: 14%;
+    width: 80%;
     border-radius: 4px;
   }
 
@@ -220,18 +216,15 @@
   .single-window .window {
     width: 100%;
   }
-  .windows .window {
-    position: absolute;
+  /* A whole template page, started near the top of the tile and left to run off the bottom. */
+  .page-tile {
+    align-items: flex-start;
   }
-  .windows .window:first-child {
-    top: 9%;
-    left: 6%;
+  .page-tile img {
+    flex: none;
     width: 76%;
-  }
-  .windows .window:last-child {
-    right: 6%;
-    bottom: 9%;
-    width: 62%;
+    margin-top: clamp(24px, 4vw, 72px);
+    border-radius: 4px;
   }
   .handheld img {
     width: auto;
@@ -475,9 +468,6 @@
     }
     .single-window {
       height: 290px;
-    }
-    .windows {
-      height: 330px;
     }
     .pair .phone {
       width: 40%;

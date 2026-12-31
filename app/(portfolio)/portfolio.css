@@ -229,6 +229,13 @@ html:has(.portfolio) {
     height: 86%;
     width: auto;
   }
+  .full-page {
+    padding: clamp(16px, 4.5vw, 80px);
+  }
+  .full-page img {
+    width: min(100%, 800px);
+    height: auto;
+  }
   .wide-image {
     border-radius: 4px;
     width: 100%;
