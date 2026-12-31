@@ -197,18 +197,18 @@
     gap: clamp(12px, 2.4vw, 40px);
   }
   .trio .phone {
-    width: 25%;
+    width: min(25%, 250px);
     margin-bottom: -5%;
   }
   .trio .phone:nth-child(2) {
-    width: 33%;
+    width: min(33%, 330px);
     margin-bottom: -15%;
   }
   .single-window {
     padding-inline: clamp(20px, 5vw, 88px);
   }
   .single-window .window {
-    width: 100%;
+    width: min(100%, 1180px);
   }
   .handheld img {
     width: auto;
@@ -466,6 +466,9 @@
     }
     .more-work .tile {
       height: 300px;
+    }
+    .more-work .bleed {
+      height: 82vw;
     }
     .experience {
       font-size: 17px;
