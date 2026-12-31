@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 
-export const alt = "Yaniv Tsoref | Product manager, designer and builder";
+export const alt = "I’m Yaniv Tsoref. I plan, design and build digital products.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -20,7 +20,7 @@ export default async function Image() {
         color: "#121313",
       }}
     >
-      <div style={{ fontSize: 30 }}>Yaniv Tsoref</div>
+      <div style={{ fontSize: 30 }}>yantso.com</div>
       <div
         style={{
           display: "flex",
@@ -30,8 +30,9 @@ export default async function Image() {
           letterSpacing: "-0.04em",
         }}
       >
-        <span>Product manager,</span>
-        <span>designer and builder.</span>
+        <span>I’m Yaniv Tsoref.</span>
+        <span>I plan, design and build</span>
+        <span>digital products.</span>
       </div>
     </div>,
     size,

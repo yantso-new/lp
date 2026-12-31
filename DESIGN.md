@@ -2,10 +2,19 @@
 
 ## Portfolio (home page and case studies)
 Lives in `app/(portfolio)`, with its own light look scoped under `.portfolio` in `portfolio.css`. The dark system below still applies to the blog and service pages.
-- Pale grey page `#f3f4f4`, tiles `#e4e5e5`, text `#121313`, secondary text `#5e6262`. Colour comes only from the product screens.
-- Inter Tight, 400 and 500. Headings are medium weight with tight tracking; captions are 15px, case study text 17px.
-- 12-column grid with uneven project tiles, 16px gaps and 3px corners. No borders, shadows, icons, arrows or motion.
-- Case studies are files in `content/case-studies`; `index.ts` sets the reading order. Screens live in `public/portfolio` and are shown with `<Screenshot>`, which needs each file's pixel size.
+- Pale grey page `#f3f4f4`, text `#121313`, secondary text `#5a5e5e`, hairlines `#d5d8d8`. Case study tiles are neutral `#e4e5e5`.
+- Each product has one quiet colour behind its screens on the home page (`.tint-*` in `home.css`). The same colour is used in the hero and in the project tile. Do not use these colours for text or controls.
+- Inter Tight, 400 and 500, tight tracking. Home headline 44–112px at 1.02 line height, section headings 28–44px, project names 18px, body 16–18px, with 1.55 line height for paragraphs on the home page. Case study titles stay at 36–68px.
+- Space comes first. When a section feels full, show less or let it get taller; do not tighten it. `--gutter` (20–88px, `portfolio.css`) sets the page edge. `--gap` (16–44px) is the column gap for every home page grid, and `--section-space` (120–248px) separates sections; both are in `home.css`.
+- Hero: the name is in the headline, with about 9.6vw above it and 8.4vw below. The intro sits beside it in four columns as two short paragraphs, then the links; it moves under the headline at 1200px and below. A full-width shelf of three products follows (two on mobile). The shelf runs past the fold: never fit the hero to the screen height by shrinking the space around the headline.
+- Shelf screens take 52% of their panel on desktop and 64% at 1000px and below. The shelf height and its spacing are set in vw so the phones always reach its bottom edge.
+- IndieHost Builder is hidden for now: its case study file stays in `content/case-studies`, `/work/indiehost` redirects to the work list, and showing it again means adding it back in `index.ts` and on the home page and removing that redirect.
+- Evervida shows a product page. In its tile the desktop window and phone sit side by side so the price and button stay visible.
+- 12-column grid with uneven project tiles, `--gap` between columns, 72–160px between rows and 4px corners. The header is sticky. No shadows, icons or arrows. Hairlines only in the experience list.
+- Unfinished products carry a small status label beside the name (`status` in the case study file). Projects without a case study link to the live site with `<SiteLink>`.
+- Motion: the hero shelf rises once on load and screens lift 10px on hover. Both, and smooth scrolling, are off with reduced motion.
+- Home page rules live in `home.css`, scoped under `.home`. Rules shared with case studies live in `portfolio.css`.
+- Case studies are files in `content/case-studies`; `index.ts` sets the reading order, which follows the home page. Screens live in `public/portfolio` and are shown with `<Screenshot>`, which needs each file's pixel size.
 
 ## Design intent
 A restrained, dark portfolio and editorial blog for Yaniv Tsoref. Match the existing Geist typography and neutral palette. Use generous whitespace and clear reading hierarchy. Sanity Studio uses its own editor UI, without the marketing footer or cookie banner.

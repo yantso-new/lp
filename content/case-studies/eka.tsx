@@ -8,6 +8,7 @@ export const eka: CaseStudy = {
   summary:
     "An Android app for yoga teachers to check people in and take payment, even when the signal drops.",
   role: "Product, design and build, 2025 to now",
+  status: "Ready for pilot",
   facts: [
     ["Role", "Product, design and build"],
     ["When", "2025 to now"],

@@ -7,6 +7,7 @@ export const indiehost: CaseStudy = {
   title: "A website for a rental home, from one link",
   summary: "Paste an Airbnb link and get a website for your rental home.",
   role: "Product, design and build, 2026",
+  status: "Work in progress",
   facts: [
     ["Role", "Product, design and build"],
     ["When", "December 2026"],
@@ -68,13 +69,24 @@ export const indiehost: CaseStudy = {
       </div>
       <figure>
         <div className="three-up">
-          <Screenshot name="ih-sanctuary" alt="Sample rental website in the Sanctuary template" />
-          <Screenshot name="ih-coastal" alt="The same website in the Coastal template" />
-          <Screenshot name="ih-noir" alt="The same website in the Noir template" />
+          <Screenshot name="ih-dome-sanctuary" alt="Sample rental website in the Sanctuary template" />
+          <Screenshot name="ih-dome-coastal" alt="The same website in the Coastal template" />
+          <Screenshot name="ih-dome-noir" alt="The same website in the Noir template" />
         </div>
         <figcaption>
-          One set of content in three templates. The home and its reviews are sample data.
+          One set of content in three templates. The photos are of my own dome. All the text, including the
+          rating and reviews, is sample data.
         </figcaption>
+      </figure>
+      <figure className="after-text">
+        <div className="frame full-page">
+          <Screenshot
+            name="ih-page"
+            alt="The whole Coastal website: photos, story, amenities, reviews, location, questions and a booking form"
+            sizes="(max-width: 760px) 90vw, 800px"
+          />
+        </div>
+        <figcaption>The Coastal template, the whole page. The text, rating and reviews are sample data.</figcaption>
       </figure>
       <figure className="after-text">
         <div className="frame screen lead-frame">

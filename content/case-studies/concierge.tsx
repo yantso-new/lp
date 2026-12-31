@@ -7,6 +7,7 @@ export const concierge: CaseStudy = {
   title: "An AI assistant that knows when to stay quiet",
   summary: "An AI assistant for rental guests that knows when to stay quiet.",
   role: "Product, design and build, 2026",
+  status: "Closed beta",
   facts: [
     ["Role", "Product, design and build"],
     ["Built with", "Next.js, Convex and AI coding tools"],

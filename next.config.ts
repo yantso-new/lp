@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/work", destination: "/#work", permanent: false },
+      // Hidden for now, so the address is kept for when it comes back.
+      { source: "/work/indiehost", destination: "/#work", permanent: false },
       { source: "/case-studies/parcela-ja", destination: "/work/parcela-ja", permanent: false },
       { source: "/case-studies/wix-coupons", destination: "/work/wix-payments", permanent: false },
     ];

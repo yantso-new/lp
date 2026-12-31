@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { Screenshot } from "@/components/portfolio/screenshot";
-import { WorkLink } from "@/components/portfolio/work-link";
+import { SiteLink, WorkLink } from "@/components/portfolio/work-link";
+import "./home.css";
 
 const siteUrl = "https://www.yantso.com";
 
@@ -17,120 +19,211 @@ const person = {
 
 export default function Home() {
   return (
-    <main>
+    <main className="home">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }}
       />
       <div className="hero">
-        <h1>Product manager, designer and builder.</h1>
-        <p className="intro-main">
-          I can take any one of these roles, or all three, depending on what the team needs. I understand how
-          the parts of a product fit together, so I can decide what to make, design it and get it working with
-          AI coding tools.
-        </p>
-        <p className="intro-side">
-          18 years in product design, including payments at Wix and AI health tools at MobileODT and
-          Diagnostic Robotics. Available now, remote from Portugal: full-time, part-time or contract.
-        </p>
+        <div className="hero-text">
+          <h1>
+            I’m Yaniv Tsoref.
+            <br />I plan, design and build digital products.
+          </h1>
+          <div className="hero-side">
+            <p>
+              18 years in product design, including payments at Wix and AI health tools at MobileODT and
+              Diagnostic Robotics.
+            </p>
+            <p>
+              Available now, remote from Portugal:{" "}
+              <span className="whitespace-nowrap">full-time</span>,{" "}
+              <span className="whitespace-nowrap">part-time</span> or contract.
+            </p>
+            <p className="links">
+              <a href="#work">See the work</a>
+              <a href="mailto:hello@yantso.com">hello@yantso.com</a>
+            </p>
+          </div>
+        </div>
+        <ul className="shelf">
+          <li className="tint-evervida">
+            <a href="https://www.evervida.eu/" target="_blank" rel="noopener">
+              Evervida<span className="sr-only"> (opens in a new tab)</span>
+              <Screenshot priority name="ev-phone" alt="" sizes="(max-width: 760px) 34vw, (max-width: 1000px) 22vw, 18vw" />
+            </a>
+          </li>
+          <li className="tint-eka">
+            <Link href="/work/eka">
+              Eka
+              <Screenshot priority name="eka-door" alt="" sizes="(max-width: 760px) 34vw, (max-width: 1000px) 22vw, 18vw" />
+            </Link>
+          </li>
+          <li className="tint-parcela-ja">
+            <Link href="/work/parcela-ja">
+              Parcela Já
+              <Screenshot priority name="pj-home" alt="" sizes="(max-width: 760px) 34vw, (max-width: 1000px) 22vw, 18vw" />
+            </Link>
+          </li>
+        </ul>
       </div>
-      <div id="work" className="section">
+      <section id="work">
         <h2>Recent work</h2>
-        <div className="work-grid">
-          <WorkLink slug="eka">
-            <span className="tile phones">
+        <div className="projects">
+          <SiteLink
+            id="evervida"
+            href="https://www.evervida.eu/"
+            name="Evervida"
+            role="My own business: product, design and build, 2026"
+            summary="An online store for sustainable furniture, in English and Portuguese."
+          >
+            <div className="tile window-phone tint-evervida">
               <Screenshot
-                priority
+                className="window"
+                name="ev-page"
+                alt="Evervida product page for a rustic side table, with photos beside a pool, the price and Add To Cart"
+                sizes="(max-width: 760px) 90vw, 1100px"
+              />
+              <Screenshot
+                className="phone"
+                name="ev-list"
+                alt="Evervida product list on a phone, with photos and prices"
+                sizes="300px"
+              />
+            </div>
+          </SiteLink>
+          <WorkLink slug="eka">
+            <div className="tile pair tint-eka">
+              <Screenshot
+                className="phone"
                 name="eka-door"
                 alt="Class list with no signal: three people checked in, two waiting to send"
-                sizes="320px"
-              />
-              <Screenshot name="eka-date" alt="New class form with Tuesday and 18:00 chosen" sizes="320px" />
-              <Screenshot name="eka-paid" alt="Settle up sheet with everyone paid" sizes="320px" />
-            </span>
-          </WorkLink>
-          <WorkLink slug="concierge">
-            <span className="tile pair-phones">
-              <Screenshot
-                name="con-locked"
-                alt="Guest home before check-in, later stages locked"
-                sizes="320px"
+                sizes="300px"
               />
               <Screenshot
-                name="con-verify"
-                alt="Checking a guest’s details against an existing stay"
-                sizes="320px"
+                className="phone"
+                name="eka-date"
+                alt="New class form with Tuesday and 18:00 chosen"
+                sizes="300px"
               />
-            </span>
-          </WorkLink>
-          <WorkLink slug="indiehost">
-            <span className="tile screen">
-              <Screenshot name="ih-coastal" alt="A rental website made with IndieHost Builder" />
-            </span>
+            </div>
           </WorkLink>
           <WorkLink slug="parcela-ja">
-            <span className="tile phones">
+            <div className="tile trio tint-parcela-ja">
+              <Screenshot className="phone" name="pj-id" alt="Identity check introduction" sizes="260px" />
               <Screenshot
+                className="phone"
                 name="pj-home"
                 alt="Home screen with search, categories and nearby stores"
-                sizes="320px"
+                sizes="340px"
               />
-              <Screenshot name="pj-id" alt="Identity check introduction" sizes="320px" />
-              <Screenshot name="pj-wallet" alt="Transactions in progress and completed" sizes="320px" />
-            </span>
+              <Screenshot
+                className="phone"
+                name="pj-wallet"
+                alt="Transactions in progress and completed"
+                sizes="260px"
+              />
+            </div>
           </WorkLink>
+          <WorkLink slug="concierge">
+            <div className="tile pair tint-concierge">
+              <Screenshot
+                className="phone"
+                name="con-before"
+                alt="Guest home before check-in, later stages locked"
+                sizes="300px"
+              />
+              <Screenshot
+                className="phone"
+                name="con-qa"
+                alt="A common question about parking, opened to show the answer"
+                sizes="300px"
+              />
+            </div>
+          </WorkLink>
+          <SiteLink
+            id="eco-dome"
+            href="https://ecodome.indiehost.dev/"
+            name="Romantic Eco Dome"
+            role="My own rental: design and build"
+            summary="A direct booking website for an off-grid stay in the Algarve."
+          >
+            <div className="tile single-window tint-eco-dome">
+              <Screenshot
+                className="window"
+                name="eco-dome"
+                alt="Eco Dome home page: the dome at dusk with a date and guest picker"
+                sizes="(max-width: 760px) 90vw, 760px"
+              />
+            </div>
+          </SiteLink>
         </div>
-      </div>
-      <div className="section">
+      </section>
+      <section>
         <h2>Earlier work</h2>
-        <div className="work-grid">
+        <div className="projects">
           <WorkLink slug="mobileodt">
-            <span className="tile device">
+            <div className="tile handheld tint-mobileodt">
               <Screenshot
                 name="eva"
                 alt="Handheld MobileODT device with the captured images screen, clinical image blurred"
-                sizes="320px"
+                sizes="400px"
               />
-            </span>
+            </div>
           </WorkLink>
           <WorkLink slug="wix-payments">
-            <span className="tile screen">
-              <Screenshot name="wix-choose" alt="Screen where a merchant chooses how customers can pay" />
-            </span>
+            <div className="tile single-window tint-wix-payments">
+              <Screenshot
+                className="window"
+                name="wix-choose"
+                alt="Screen where a merchant chooses how customers can pay"
+                sizes="(max-width: 760px) 90vw, 760px"
+              />
+            </div>
           </WorkLink>
         </div>
-      </div>
-      <section className="section">
+      </section>
+      <section>
         <h2>More work</h2>
         <div className="more-work">
           <div>
-            <span className="tile cover">
-              <Screenshot name="nanit" alt="Nanit camera beside its app, on the step for choosing a stand" />
-            </span>
+            <div className="tile cover">
+              <Screenshot
+                name="nanit"
+                alt="Nanit camera beside its app, on the step for choosing a stand"
+                sizes="(max-width: 760px) 100vw, 640px"
+              />
+            </div>
             <h3>Nanit</h3>
             <p>Onboarding, setup and connection troubleshooting for an AI baby monitor.</p>
           </div>
           <div>
-            <span className="tile single">
+            <div className="tile one tint-fk">
               <Screenshot
+                className="phone"
                 name="fk"
                 alt="Family Keeper screen for adding a child’s year of birth"
-                sizes="320px"
+                sizes="240px"
               />
-            </span>
+            </div>
             <h3>Family Keeper, Cybereason</h3>
             <p>iOS app for keeping children safe online.</p>
           </div>
           <div>
-            <span className="tile screen">
-              <Screenshot name="hyper" alt="HyperAd list of generated ad scripts" />
-            </span>
+            <div className="tile bleed tint-hyper">
+              <Screenshot
+                className="window"
+                name="hyper"
+                alt="HyperAd list of generated ad scripts"
+                sizes="(max-width: 760px) 130vw, 700px"
+              />
+            </div>
             <h3>HyperAd</h3>
             <p>A web app that writes ad scripts with AI.</p>
           </div>
         </div>
       </section>
-      <section id="experience" className="section">
+      <section id="experience" className="columns">
         <h2>Experience</h2>
         <dl className="experience">
           <div>
@@ -175,8 +268,15 @@ export default function Home() {
           </div>
         </dl>
       </section>
-      <section className="section">
-        <h2>Where I fit in a team</h2>
+      <section>
+        <div className="columns">
+          <h2>Where I fit in a team</h2>
+          <p className="roles-intro">
+            I can take any one of these roles, or all three, depending on what the team needs. I understand
+            how the parts of a product fit together, so I can decide what to make, design it and get it
+            working with AI coding tools.
+          </p>
+        </div>
         <dl className="roles">
           <div>
             <dt>Product manager</dt>
@@ -201,12 +301,11 @@ export default function Home() {
           </div>
         </dl>
       </section>
-      <section className="section about">
-        <Screenshot name="yaniv" alt="Portrait of Yaniv Tsoref" />
+      <section className="columns about">
+        <Screenshot name="yaniv" alt="Portrait of Yaniv Tsoref" sizes="384px" />
         <div>
           <p className="statement">
-            Being part of the decision on how a product is built makes every design conversation after it
-            faster.
+            Design goes faster when I help decide how the product gets built.
           </p>
           <p className="bio">
             I live in Lagos, Portugal, and work in English and Hebrew. I build with React, Next.js and AI
