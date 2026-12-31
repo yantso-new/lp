@@ -4,9 +4,11 @@
 Lives in `app/(portfolio)`, with its own light look scoped under `.portfolio` in `portfolio.css`. The dark system below still applies to the blog and service pages.
 - Pale grey page `#f3f4f4`, text `#121313`, secondary text `#5a5e5e`, hairlines `#d5d8d8`. Case study tiles are neutral `#e4e5e5`.
 - Each product has one quiet colour behind its screens on the home page (`.tint-*` in `home.css`). The same colour is used in the hero and in the project tile. Do not use these colours for text or controls.
-- Inter Tight, 400 and 500, tight tracking. Home headline 44–120px, section headings 28–44px, project names 18px, body 16–17px. Case study titles stay at 36–68px.
-- Hero: fills the first screen. The name is in the headline, with the work and email links beside it and a full-width shelf of five products below (four on tablet, three on mobile).
-- 12-column grid with uneven project tiles, 16px gaps and 4px corners. The header is sticky. No shadows, icons or arrows. Hairlines only in the experience list.
+- Inter Tight, 400 and 500, tight tracking. Home headline 44–112px at 1.02 line height, section headings 28–44px, project names 18px, body 16–18px, with 1.55 line height for paragraphs on the home page. Case study titles stay at 36–68px.
+- Space comes first. When a section feels full, show less or let it get taller; do not tighten it. `--gutter` (20–88px, `portfolio.css`) sets the page edge. `--gap` (16–44px) is the column gap for every home page grid, and `--section-space` (120–248px) separates sections; both are in `home.css`.
+- Hero: the name is in the headline, with about 9.6vw above it and 8.4vw below. The intro sits beside it in four columns as two short paragraphs, then the links; it moves under the headline at 1200px and below. A full-width shelf of four products follows (three on tablet, two on mobile). The shelf runs past the fold: never fit the hero to the screen height by shrinking the space around the headline.
+- Shelf screens take 64% of their panel. The shelf height and its spacing are set in vw so the phones always reach its bottom edge.
+- 12-column grid with uneven project tiles, `--gap` between columns, 72–160px between rows and 4px corners. The header is sticky. No shadows, icons or arrows. Hairlines only in the experience list.
 - Unfinished products carry a small status label beside the name (`status` in the case study file). Projects without a case study link to the live site with `<SiteLink>`.
 - Motion: the hero shelf rises once on load and screens lift 10px on hover. Both, and smooth scrolling, are off with reduced motion.
 - Home page rules live in `home.css`, scoped under `.home`. Rules shared with case studies live in `portfolio.css`.

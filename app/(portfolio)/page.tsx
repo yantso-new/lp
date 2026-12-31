@@ -33,8 +33,12 @@ export default function Home() {
           <div className="hero-side">
             <p>
               18 years in product design, including payments at Wix and AI health tools at MobileODT and
-              Diagnostic Robotics. Available now, remote from Portugal:{" "}
-              <span className="whitespace-nowrap">full-time</span>, part-time or contract.
+              Diagnostic Robotics.
+            </p>
+            <p>
+              Available now, remote from Portugal:{" "}
+              <span className="whitespace-nowrap">full-time</span>,{" "}
+              <span className="whitespace-nowrap">part-time</span> or contract.
             </p>
             <p className="links">
               <a href="#work">See the work</a>
@@ -46,13 +50,13 @@ export default function Home() {
           <li className="tint-evervida">
             <a href="https://www.evervida.eu/" target="_blank" rel="noopener">
               Evervida<span className="sr-only"> (opens in a new tab)</span>
-              <Screenshot priority name="ev-product" alt="" sizes="(max-width: 760px) 34vw, 260px" />
+              <Screenshot priority name="ev-product" alt="" sizes="(max-width: 760px) 34vw, 280px" />
             </a>
           </li>
           <li className="tint-eka">
             <Link href="/work/eka">
               Eka
-              <Screenshot priority name="eka-door" alt="" sizes="(max-width: 760px) 34vw, 260px" />
+              <Screenshot priority name="eka-door" alt="" sizes="(max-width: 760px) 34vw, 280px" />
             </Link>
           </li>
           <li className="tint-indiehost">
@@ -64,13 +68,7 @@ export default function Home() {
           <li className="tint-parcela-ja">
             <Link href="/work/parcela-ja">
               Parcela Já
-              <Screenshot priority name="pj-home" alt="" sizes="(max-width: 760px) 34vw, 260px" />
-            </Link>
-          </li>
-          <li className="tint-mobileodt">
-            <Link href="/work/mobileodt">
-              MobileODT
-              <Screenshot name="eva" alt="" sizes="320px" />
+              <Screenshot priority name="pj-home" alt="" sizes="(max-width: 760px) 34vw, 280px" />
             </Link>
           </li>
         </ul>
