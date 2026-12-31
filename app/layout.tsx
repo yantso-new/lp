@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Yaniv Tsoref | Product manager, designer and builder",
+        alt: "I’m Yaniv Tsoref. I plan, design and build digital products.",
       },
     ],
   },
